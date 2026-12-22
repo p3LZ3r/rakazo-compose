@@ -14,7 +14,7 @@ Coolify's compose validator rejects variables in the container path of a volume
 upstream file from v0.13.0 on undeployable there. The `updater` service is profile-gated
 (`profiles: [updater]`) and is not started in this setup anyway.
 
-Source tag: **v0.39.0** (`infra/compose/docker-compose.images.yml`).
+Source tag: **v0.40.0** (identical to v0.39.0) (`infra/compose/docker-compose.images.yml`).
 
 ## Updating
 
